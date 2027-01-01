@@ -56,3 +56,18 @@ A fork agent launched for the Admin audit went rogue and:
 
 ### Next step
 Review and merge PR #8029 (email fixes) and PR #8030 (sidebar). Then decide on #8024 (orchestrator buttons). After that, start Admin Control System Phase 1: Redis cache for GlobalSettings in `plan-limits.service.ts`.
+
+---
+
+## 2027-01-01
+
+### What we did
+- Reviewed environment/integration configuration and issue-to-PR mappings.
+- Set up daily, weekly and monthly work logs.
+- Fixed GCX QA issues via PRs #8149, #8150, #8151, #8152.
+
+### Unfinished
+- Live payment setup, email testing, PR status verification.
+
+### Next step
+- See `daily-work/2027/01/2027-01-01.md`.
