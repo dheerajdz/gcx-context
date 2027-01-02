@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="256" viewBox="0 0 760 256" role="img" aria-label="Issues mapped to each PR">
+<rect width="760" height="256" fill="#ffffff"/>
+<text x="24" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#0f172a">Issues mapped to each PR</text>
+<text x="78" y="75" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f172a">#8151</text>
+<rect x="90" y="56" width="600" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="90" y="56" width="600.0" height="26" rx="4" fill="#16a34a"/>
+<text x="698.0" y="75" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">8</text>
+<text x="78" y="119" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f172a">#8149</text>
+<rect x="90" y="100" width="600" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="90" y="100" width="525.0" height="26" rx="4" fill="#16a34a"/>
+<text x="623.0" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">7</text>
+<text x="78" y="163" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f172a">#8150</text>
+<rect x="90" y="144" width="600" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="90" y="144" width="525.0" height="26" rx="4" fill="#16a34a"/>
+<text x="623.0" y="163" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">7</text>
+<text x="78" y="207" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f172a">#8152</text>
+<rect x="90" y="188" width="600" height="26" rx="4" fill="#e2e8f0"/>
+<rect x="90" y="188" width="150.0" height="26" rx="4" fill="#16a34a"/>
+<text x="248.0" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">2</text>
+</svg>
