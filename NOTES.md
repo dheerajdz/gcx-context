@@ -71,3 +71,18 @@ Review and merge PR #8029 (email fixes) and PR #8030 (sidebar). Then decide on #
 
 ### Next step
 - See `daily-work/2027/01/2027-01-01.md`.
+
+---
+
+## 2027-01-02
+
+### What we did
+- Reviewed the 2027-01-01 daily log and gave a pointer summary.
+- Set up the automatic work-log rule with timestamps and daily work hours.
+- Added this daily report (session start 13:19 IST; end and hours not captured yet).
+
+### Unfinished
+- End-of-day hours total for 2027-01-02.
+
+### Next step
+- See `daily-work/2027/01/2027-01-02.md`.
