@@ -88,3 +88,4 @@ Review and merge PR #8029 (email fixes) and PR #8030 (sidebar). Then decide on #
 - See `daily-work/2027/01/2027-01-02.md`.
 - Added productivity dashboard with SVG charts (`PRODUCTIVITY.md`, `assets/charts/`, `scripts/generate-charts.mjs`).
 - Embedded productivity charts in README.md.
+- Merged PR #1 into main (commit 80ea264); charts now show on the repo home README.
