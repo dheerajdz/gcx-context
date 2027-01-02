@@ -89,3 +89,7 @@ Review and merge PR #8029 (email fixes) and PR #8030 (sidebar). Then decide on #
 - Added productivity dashboard with SVG charts (`PRODUCTIVITY.md`, `assets/charts/`, `scripts/generate-charts.mjs`).
 - Embedded productivity charts in README.md.
 - Merged PR #1 into main (commit 80ea264); charts now show on the repo home README.
+- Merged PR #2 into main (commit 02d31d2).
+- Reviewed the shadow-fork-mainnet package (STEPS.md, fork.sh, shadowswap/main.go) statically; fork.sh syntax passed. Mainnet shadow fork run was not possible on this host (Windows, 16 GB RAM, 367 GB free disk, no Go/lz4, missing XDC binaries and private XDC-revert source).
+- Checked XDC mainnet snapshot headers (934 GB, Last-Modified 7 Nov 2026, HTTPS redirects to plain HTTP, no checksum) and public RPC (chain id 50, height about 110,968,976).
+- Daily work hours 2027-01-02: 1.25 h (2 sessions, session still open).

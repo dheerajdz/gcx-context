@@ -10,8 +10,8 @@ node scripts/generate-charts.mjs
 | Metric | Value |
 |---|---|
 | Days recorded | 3 |
-| Tasks completed (total) | 16 |
-| Verified work hours (total) | 0.75 h |
+| Tasks completed (total) | 18 |
+| Verified work hours (total) | 1.25 h |
 | Issues mapped to PRs | 25 |
 | Issues with no PR | 6 |
 
@@ -32,6 +32,6 @@ node scripts/generate-charts.mjs
 ## Daily data
 | Date | Tasks completed | Hours | Issues mapped | Issues unmapped |
 |---|---|---|---|---|
-| 2027-01-02 | 5 | 0.75 h | 0 | 0 |
+| 2027-01-02 | 7 | 1.25 h | 0 | 0 |
 | 2027-01-01 | 7 | Not captured | 24 | 6 |
 | 2026-12-31 | 4 | Not captured | 1 | 0 |
