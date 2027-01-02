@@ -86,3 +86,4 @@ Review and merge PR #8029 (email fixes) and PR #8030 (sidebar). Then decide on #
 
 ### Next step
 - See `daily-work/2027/01/2027-01-02.md`.
+- Added productivity dashboard with SVG charts (`PRODUCTIVITY.md`, `assets/charts/`, `scripts/generate-charts.mjs`).
